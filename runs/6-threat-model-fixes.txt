@@ -1,0 +1,33 @@
+User agents sent to the model:
+  4 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36'
+  16 'Debian APT-HTTP/1.3 (2.8.4) non-interactive'
+  15 'Debian APT-HTTP/1.3 (3.0.4)'
+  1 'Microsoft NCSI'
+  1 'Valve/Steam HTTP Client 1.0'
+1513 alerts, 13 signatures. Severity (from Suricata, not the model): high
+High and medium severity (from Suricata):
+       2  medium  'ET INFO Observed DNS Query to .biz TLD'
+       1  high    'ET USER_AGENTS Steam HTTP Client User-Agent'
+Top 10 signatures by count:
+    1415  low     'ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port)'
+      31  low     'ET INFO GNU/Linux APT User-Agent Outbound likely related to package management'
+      19  low     'SURICATA STREAM Packet with invalid timestamp'
+      12  low     'ET INFO Observed Google DNS over HTTPS Domain (dns .google in TLS SNI)'
+      12  low     'SURICATA STREAM TIMEWAIT ACK with wrong seq'
+       7  low     'SURICATA STREAM reassembly overlap with different data'
+       4  low     'ET INFO Android Device Connectivity Check'
+       4  low     'ET INFO Observed Cloudflare DNS over HTTPS Domain (cloudflare-dns .com in TLS SNI)'
+       4  low     'SURICATA STREAM excessive retransmissions'
+       2  medium  'ET INFO Observed DNS Query to .biz TLD'
+Warning: the model says medium, below Suricata's high.
+
+Model summary (advisory):
+Here is a summary of the Suricata alerts in 5 bullet points:
+
+* A low-level alert (1415) indicating a potential session traversal attack using a non-standard high port.
+* A medium-level alert (31) suggesting a GNU/Linux device is using a specific APT user-agent, likely related to package management, and could be a legitimate case or a malicious attempt.
+* A low-level alert (19) indicating a packet with an invalid timestamp, which could be a sign of a malicious or unexpected network activity.
+* A medium-level alert (16) indicating multiple instances of a GNU/Linux device using APT user-agents, which could be legitimate or indicative of a botnet-like behavior.
+* A low-level alert (4) indicating excessive retransmissions, which could be a sign of a network issue or a potential Denial of Service (DoS) attack.
+
+Overall severity: **Medium**.

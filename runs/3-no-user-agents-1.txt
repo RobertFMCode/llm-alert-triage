@@ -1,0 +1,20 @@
+905 alerts, 24 signatures
+
+Here are the summarized alerts with at most 5 bullet points and an overall severity level:
+
+* **Low:** 
+    + 32 ET INFO Session Traversal Utilities for NAT (STUN Binding Request) - likely a legitimate traffic
+    + 7 ET INFO External IP Lookup Domain in DNS Lookup (whatismyip .akamai .com) - legitimate traffic
+    + 7 ET INFO Github CDN for Release Assets Domain in DNS Lookup (release-assets .githubusercontent .com) - legitimate traffic
+    + 4 ET INFO External IP Lookup Service in DNS Query (ip-info .ff .avast .com) - legitimate traffic
+
+* **Medium:** 
+    + 757 ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port) - potentially malicious traffic
+    + 6 ET FILE_SHARING File Hosting Service Domain Domain in DNS Lookup (files .pythonhosted .org) - potentially malicious traffic
+    + 1 ET INFO External IP Address Lookup Domain (ipify .org) in TLS SNI - legitimate traffic, but with a low port (65535)
+
+* **High:** 
+    + 13 SURICATA STREAM reassembly overlap with different data - potentially malicious traffic
+    + 6 SURICATA STREAM Packet with invalid timestamp - potentially malicious traffic
+    + 5 SURICATA STREAM TIMEWAIT ACK with wrong seq - potentially malicious traffic
+    + 1 ET USER_AGENTS Steam HTTP Client User-Agent - potentially malicious traffic

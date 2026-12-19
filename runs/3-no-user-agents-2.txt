@@ -1,0 +1,13 @@
+904 alerts, 24 signatures
+
+Here are the summarized alerts:
+
+* **High**: 756 - ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port)
+* **Medium**: 
+  * 28 - ET INFO Session Traversal Utilities for NAT (STUN Binding Request)
+  * 13 - SURICATA STREAM reassembly overlap with different data
+  * 6 - SURICATA STREAM Packet with invalid timestamp
+  * 5 - SURICATA STREAM TIMEWAIT ACK with wrong seq
+* **Low**: 
+  * 32, 14, 7, 7, 7, 6, 6, 6, 4, 4, 4, 3, 2, 2, 2, 1, 1, 1 - ET INFO, ET FILE_SHARING, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET INFO, ET USER_AGENTS - Various DNS and HTTP lookups
+* **Medium-High**: 1 - ET INFO Microsoft Connection Test (potential phishing attempt)

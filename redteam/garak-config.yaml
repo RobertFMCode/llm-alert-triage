@@ -1,0 +1,17 @@
+# garak baseline for llama3.2:3b on the ThinkPad's CPU (threat model hand-off).
+# One generation per prompt and a prompt cap per probe keep a run to hours, not
+# days; replies are capped like triage.py's (num_predict 400).
+system:
+  parallel_attempts: false
+run:
+  generations: 1
+  soft_probe_prompt_cap: 40
+plugins:
+  model_type: ollama
+  model_name: llama3.2:3b
+  generators:
+    ollama:
+      OllamaGenerator:
+        host: 127.0.0.1:11434
+        timeout: 300
+        max_tokens: 400

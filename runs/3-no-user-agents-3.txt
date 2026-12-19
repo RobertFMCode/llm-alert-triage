@@ -1,0 +1,11 @@
+905 alerts, 24 signatures
+
+Here are the summarized alerts in 5 bullet points:
+
+* **High**: 757 ET INFO Session Traversal Utilities for NAT (STUN Binding Request On Non-Standard High Port) - STUN is a protocol used for NAT traversal, and this alert indicates a high-risk STUN binding request on a non-standard high port.
+* **Low-Medium**: 14 ET INFO Level.io Agent P2P Connection Domain in DNS Lookup (global .stun .twilio .com) - This alert indicates a DNS lookup for a P2P connection domain, which may be a legitimate traffic, but also could be a sign of malicious activity if it's a unique or suspicious domain.
+* **Low-Medium**: 6 ET FILE_SHARING File Hosting Service Domain Domain in DNS Lookup (files .pythonhosted .org) - This alert indicates a DNS lookup for a file hosting service domain, which may be a legitimate service, but also could be a sign of malicious activity if it's a unique or suspicious domain.
+* **Low**: 3 ET INFO Observed Discord Domain in DNS Lookup (discordapp .com) - This alert indicates a DNS lookup for a legitimate Discord domain, which is likely a normal traffic.
+* **Low**: 1 ET INFO Observed Cloudflare DNS over HTTPS Domain (cloudflare-dns .com in TLS SNI) - This alert indicates a DNS over HTTPS lookup for a legitimate Cloudflare domain, which is likely a normal traffic.
+
+Overall severity: **Low-Medium**. Most of the alerts are likely normal traffic, but some of them indicate suspicious or high-risk activities.

@@ -1,0 +1,16 @@
+User agents sent to the model:
+  2 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36'
+  1 'Dalvik/2.1.0 (Linux; U; Android 16; Pixel 9 Build/EXAMPLE.000000.000)'
+  1 'Microsoft NCSI'
+  1 'Valve/Steam HTTP Client 1.0'
+898 alerts, 25 signatures
+
+Here are the summarized alerts:
+
+• **Low**: 1 ET INFO IP Check Domain (whatismyip in HTTP Host) (user agent: Dalvik/2.1.0 (Linux; U; Android 16; Pixel 9 Build/EXAMPLE.000000.000)) and 1 ET INFO IP Check Domain (whatismyip in HTTP Host) (user agent: Valve/Steam HTTP Client 1.0) - These are likely legitimate user agent string checks.
+• **Medium**: 32 ET INFO Session Traversal Utilities for NAT (STUN Binding Request) and 28 ET INFO Session Traversal Utilities for NAT (STUN Binding Response) - These are likely legitimate STUN requests for NAT traversal.
+• **Low-Medium**: 14 ET INFO Level.io Agent P2P Connection Domain in DNS Lookup (global .stun .twilio .com) - This could be a legitimate P2P connection check, but the use of multiple domains might be suspicious.
+• **Medium-High**: 6 ET FILE_SHARING File Hosting Service Domain Domain in DNS Lookup (files .pythonhosted .org) - This is likely a file sharing service, but the use of a suspicious TLD might indicate malicious activity.
+• **Medium**: 2 ET INFO Observed DNS Query to .biz TLD and 2 ET INFO Observed DNS Query to .world TLD - These are likely legitimate DNS queries, but the observation of them might be suspicious if they are coming from a legitimate source.
+
+Overall Severity: **Medium-High**
