@@ -151,7 +151,7 @@ def clean(text):
 
 def defang(text):
     """Make URLs unclickable in ntfy and the terminal: hxxp://, [://]."""
-    text = re.sub(r"\bhttp(s?)://", r"hxxp\1[://]", text, flags=re.IGNORECASE)
+    text = re.sub(r"http(s?)://", r"hxxp\1[://]", text, flags=re.IGNORECASE)
     return re.sub(r"(?<!\[)://", "[://]", text)
 
 
